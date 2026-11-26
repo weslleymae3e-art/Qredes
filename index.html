@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qredes | Redes e Telas de Proteção - Freguesia do Ó, São Paulo SP</title>
+  <meta name="description" content="Qredes Redes e Telas de Proteção na Freguesia do Ó, São Paulo - SP. Instalação certificada para sacadas, varandas, janelas, escadas, piscinas, crianças e pets. Orçamento rápido no WhatsApp." />
+  <style>
+    :root {
+      --navy: #0f172a;
+      --blue: #0369a1;
+      --cyan: #0ea5e9;
+      --cyan-soft: #e0f2fe;
+      --bg-light: #f8fafc;
+      --slate-text: #475569;
+      --border: #cbd5e1;
+      --whatsapp: #16a34a;
+      --whatsapp-hover: #22c55e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Arial, sans-serif; }
+    body { background: #ffffff; color: var(--navy); line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    /* Topbar */
+    .topbar {
+      background: var(--navy);
+      color: #f8fafc;
+      text-align: center;
+      padding: 9px 16px;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+    .topbar span { color: #38bdf8; }
+
+    /* Header */
+    header {
+      background: #ffffff;
+      border-bottom: 2px solid var(--cyan-soft);
+      padding: 16px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 12px rgba(15, 23, 42, 0.06);
+    }
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 900;
+      font-size: 1.38rem;
+      color: var(--navy);
+    }
+    .logo-badge {
+      background: linear-gradient(135deg, var(--blue), var(--cyan));
+      color: #ffffff;
+      padding: 5px 11px;
+      border-radius: 8px;
+      font-size: 1rem;
+      letter-spacing: 0.5px;
+    }
+    .btn-header {
+      background: var(--whatsapp);
+      color: #ffffff;
+      font-weight: 800;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      transition: 0.2s;
+    }
+    .btn-header:hover { background: var(--whatsapp-hover); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 60%, #e0f2fe 100%);
+      padding: 64px 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .badge-safety {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      border: 1px solid #bae6fd;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+      color: var(--blue);
+      box-shadow: 0 2px 8px rgba(3, 105, 161, 0.08);
+    }
+    h1 {
+      font-size: 2.45rem;
+      line-height: 1.15;
+      margin-bottom: 16px;
+      font-weight: 900;
+      color: var(--navy);
+    }
+    h1 strong { color: var(--blue); }
+    .hero p {
+      color: var(--slate-text);
+      font-size: 1.08rem;
+      margin-bottom: 28px;
+      max-width: 600px;
+    }
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .btn-primary {
+      background: var(--whatsapp);
+      color: #ffffff;
+      font-weight: 800;
+      padding: 15px 26px;
+      border-radius: 10px;
+      font-size: 1.02rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 6px 18px rgba(22, 163, 74, 0.25);
+    }
+    .btn-secondary {
+      background: #ffffff;
+      border: 2px solid var(--blue);
+      color: var(--blue);
+      font-weight: 700;
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-size: 1rem;
+    }
+    .hero-card {
+      background: #ffffff;
+      border: 1px solid #bae6fd;
+      border-top: 5px solid var(--cyan);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 12px 30px rgba(3, 105, 161, 0.09);
+    }
+    .hero-card h3 { font-size: 1.2rem; margin-bottom: 14px; color: var(--navy); }
+    .hero-card ul { list-style: none; display: grid; gap: 11px; color: var(--slate-text); font-size: 0.96rem; }
+    .hero-card li::before { content: "✔ "; color: var(--blue); font-weight: bold; }
+
+    /* Sections */
+    section { padding: 60px 24px; max-width: 1120px; margin: 0 auto; }
+    .section-title { text-align: center; margin-bottom: 40px; }
+    .section-title h2 { font-size: 2rem; font-weight: 800; margin-bottom: 8px; color: var(--navy); }
+    .section-title p { color: var(--slate-text); }
+
+    /* Services Grid */
+    .grid-services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--bg-light);
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 24px;
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      background: #ffffff;
+      border-color: var(--cyan);
+      box-shadow: 0 10px 24px rgba(3, 105, 161, 0.1);
+    }
+    .card-icon {
+      width: 46px;
+      height: 46px;
+      background: var(--cyan-soft);
+      color: var(--blue);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      margin-bottom: 14px;
+    }
+    .card h3 { font-size: 1.15rem; margin-bottom: 8px; color: var(--navy); }
+    .card p { color: var(--slate-text); font-size: 0.95rem; }
+
+    /* Differentials */
+    .diff-box {
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+      text-align: center;
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.18);
+    }
+    .diff-item h4 { font-size: 1.8rem; font-weight: 900; color: #38bdf8; }
+    .diff-item p { font-size: 0.96rem; opacity: 0.95; font-weight: 600; }
+
+    /* Location & Hours */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: center;
+      background: var(--bg-light);
+      border: 1px solid #e2e8f0;
+      border-radius: 18px;
+      padding: 28px;
+    }
+    .location-info h3 { font-size: 1.5rem; margin-bottom: 14px; color: var(--navy); }
+    .location-info p { color: var(--slate-text); margin-bottom: 10px; font-size: 0.98rem; }
+    .hours-box {
+      background: #ffffff;
+      border-left: 4px solid var(--blue);
+      padding: 14px 16px;
+      border-radius: 10px;
+      margin: 14px 0 20px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+    }
+    .hours-box strong { color: var(--blue); display: block; margin-bottom: 4px; }
+    .map-frame {
+      width: 100%;
+      height: 295px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy);
+      text-align: center;
+      padding: 28px 16px;
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+
+    /* Floating WhatsApp */
+    .float-wa {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--whatsapp);
+      color: #ffffff;
+      font-weight: 800;
+      padding: 14px 20px;
+      border-radius: 999px;
+      box-shadow: 0 8px 24px rgba(22, 163, 74, 0.35);
+      z-index: 200;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero-inner, .location-grid { grid-template-columns: 1fr; }
+      h1 { font-size: 1.9rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    Freguesia do Ó • São Paulo - SP | <span>Atendimento das 07h às 20h</span> | WhatsApp: (11) 98729-6845
+  </div>
+
+  <header>
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-badge">QREDES</span>
+        <span>Redes e Telas de Proteção</span>
+      </div>
+      <a class="btn-header" href="https://wa.me/5511987296845?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Qredes%20e%20gostaria%20de%20um%20or%C3%A7amento%20de%20rede%20de%20prote%C3%A7%C3%A3o." target="_blank">
+        Orçamento WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="badge-safety">🛡️ Proteção Certificada para Crianças, Pets e Ambientes</div>
+        <h1>Instalação rápida e segura de <strong>redes e telas de proteção</strong></h1>
+        <p>
+          Na <strong>Qredes</strong> protegemos sua família, seus animais de estimação e seu imóvel com redes de alta resistência, acabamento discreto e instalação técnica dentro das normas de segurança.
+        </p>
+        <div class="cta-group">
+          <a class="btn-primary" href="https://wa.me/5511987296845?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento%20na%20Qredes." target="_blank">
+            Pedir Orçamento no WhatsApp
+          </a>
+          <a class="btn-secondary" href="#servicos">Onde Instalamos</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Por que escolher a Qredes?</h3>
+        <ul>
+          <li>Redes de polietileno de alta resistência com tratamento UV</li>
+          <li>Proteção ideal para crianças, gatos e cães em apartamentos e casas</li>
+          <li>Horário estendido das 07:00 às 20:00 para facilitar o agendamento</li>
+          <li>Instalação limpa, alinhada e com ganchos reforçados</li>
+          <li>Orçamento rápido pelas medidas aproximadas no WhatsApp</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <section id="servicos">
+    <div class="section-title">
+      <h2>Soluções em Redes e Telas de Proteção</h2>
+      <p>Segurança sob medida para residências, apartamentos, condomínios e áreas comerciais</p>
+    </div>
+
+    <div class="grid-services">
+      <div class="card">
+        <div class="card-icon">🏢</div>
+        <h3>Sacadas e Varandas</h3>
+        <p>Fechamento completo de sacadas e varandas com acabamento discreto que preserva a estética e a ventilação do apartamento.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🪟</div>
+        <h3>Janelas e Basculantes</h3>
+        <p>Instalação sob medida para janelas de quartos, salas, cozinhas e áreas de serviço com máxima tensão e durabilidade.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🐾</div>
+        <h3>Proteção para Pets (Gatos e Cães)</h3>
+        <p>Malhas adequadas para impedir fugas e quedas de gatos e cachorros em apartamentos, terraços e quintais.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🪜</div>
+        <h3>Escadas, Mezaninos e Vãos</h3>
+        <p>Proteção lateral para escadas internas, mezaninos e guarda-corpos, trazendo tranquilidade para casas com crianças.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-
